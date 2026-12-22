@@ -70,4 +70,6 @@ To run your own copy with cloud stats, create a Firebase project, turn on Anonym
 
 Muhammed Shafi, Muhammed Hassaan and Muhammed Usman
 
+Repository maintained by [Muhammad Hassaan](https://github.com/hassaan7714-maker).
+
 Mobile Computing project, submitted to Muhammed Rashaf Jamil. Department of Computer Science, Air University, Fall 2026.
